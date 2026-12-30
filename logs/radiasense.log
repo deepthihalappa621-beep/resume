@@ -1,0 +1,233 @@
+2026-12-29 15:23:57 | INFO     | __main__ | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:24:10 | INFO     | ml.dicom_loader | Loaded DICOM file synthetic_chest.dcm (128x128, slices=1, modality=CR)
+2026-12-29 15:24:10 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 160x120 -> 224x224, warnings=0)
+2026-12-29 15:24:11 | INFO     | ml.image_preprocessing | Preprocessed MRI image (NIFTI, 64x64 -> 224x224, warnings=1)
+2026-12-29 15:24:11 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:24:11 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 150x150 -> 224x224, warnings=0)
+2026-12-29 15:24:12 | INFO     | services.image_service | Stored study STD-5AC06E70E991 (XRAY, PNG, 150x150)
+2026-12-29 15:24:12 | INFO     | services.image_service | Deleted study STD-5AC06E70E991
+2026-12-29 15:33:09 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:33:09 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:33:10 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:33:10 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:33:10 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:10 | INFO     | services.image_service | Stored study STD-5E4314A7C31F (XRAY, PNG, 128x128)
+2026-12-29 15:33:10 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-5E4314A7C31F: No trained weights installed.
+2026-12-29 15:33:13 | WARNING  | ml.train_xray | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 15:33:13 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:13 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:16 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:16 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:18 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:18 | INFO     | ml.train_xray | Epoch 1/1 | train_loss=0.7283 | val_loss=1.1864 | val_macro_f1=0.0
+2026-12-29 15:33:18 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:18 | INFO     | ml.model_loader | Saved checkpoint bundle: test_densenet.pt and test_densenet.joblib
+2026-12-29 15:33:19 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:19 | INFO     | ml.xray_classifier | X-Ray inference completed (densenet121, 165.9 ms, top=No Finding:0.527)
+2026-12-29 15:33:21 | INFO     | ml.dicom_loader | Loaded DICOM file synthetic_chest.dcm (128x128, slices=1, modality=CR)
+2026-12-29 15:33:22 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 160x120 -> 224x224, warnings=0)
+2026-12-29 15:33:22 | INFO     | ml.image_preprocessing | Preprocessed MRI image (NIFTI, 64x64 -> 224x224, warnings=1)
+2026-12-29 15:33:23 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:33:23 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 150x150 -> 224x224, warnings=0)
+2026-12-29 15:33:23 | INFO     | services.image_service | Stored study STD-C815D7C7EB40 (XRAY, PNG, 150x150)
+2026-12-29 15:33:23 | INFO     | services.image_service | Deleted study STD-C815D7C7EB40
+2026-12-29 15:33:24 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:33:24 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:33:24 | INFO     | services.image_service | Stored study STD-D2B245410C9E (XRAY, PNG, 128x128)
+2026-12-29 15:33:26 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_cls.pt and mri_cls.joblib
+2026-12-29 15:33:27 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_unet.pt and mri_unet.joblib
+2026-12-29 15:34:22 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:34:22 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:34:22 | INFO     | services.patient_service | Registered patient reference PAT-API-9001
+2026-12-29 15:34:22 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:34:22 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:34:23 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:23 | INFO     | services.image_service | Stored study STD-5DC7C21C473B (XRAY, PNG, 128x128)
+2026-12-29 15:34:23 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-5DC7C21C473B: No trained weights installed.
+2026-12-29 15:34:24 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:34:24 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:34:26 | WARNING  | ml.train_xray | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 15:34:26 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:26 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:27 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:27 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:28 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:28 | INFO     | ml.train_xray | Epoch 1/1 | train_loss=0.8628 | val_loss=1.0266 | val_macro_f1=0.3333
+2026-12-29 15:34:29 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:29 | INFO     | ml.model_loader | Saved checkpoint bundle: test_densenet.pt and test_densenet.joblib
+2026-12-29 15:34:29 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:29 | INFO     | ml.xray_classifier | X-Ray inference completed (densenet121, 88.7 ms, top=Pneumonia:0.510)
+2026-12-29 15:34:30 | INFO     | ml.dicom_loader | Loaded DICOM file synthetic_chest.dcm (128x128, slices=1, modality=CR)
+2026-12-29 15:34:31 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 160x120 -> 224x224, warnings=0)
+2026-12-29 15:34:31 | INFO     | ml.image_preprocessing | Preprocessed MRI image (NIFTI, 64x64 -> 224x224, warnings=1)
+2026-12-29 15:34:32 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:34:32 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 150x150 -> 224x224, warnings=0)
+2026-12-29 15:34:32 | INFO     | services.image_service | Stored study STD-4D5A582159BF (XRAY, PNG, 150x150)
+2026-12-29 15:34:32 | INFO     | services.image_service | Deleted study STD-4D5A582159BF
+2026-12-29 15:34:33 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 15:34:33 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 15:34:33 | INFO     | services.image_service | Stored study STD-2F335D182902 (XRAY, PNG, 128x128)
+2026-12-29 15:34:35 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_cls.pt and mri_cls.joblib
+2026-12-29 15:34:35 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_unet.pt and mri_unet.joblib
+2026-12-29 15:49:36 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:08 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:10 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:10 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:50:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:51:56 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:58:57 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:59:05 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:59:43 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 15:59:49 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:03:16 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:03:18 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:03:19 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:03:19 | INFO     | services.image_service | Stored study STD-A57ACECA80E0 (XRAY, JPEG, 1600x724)
+2026-12-29 16:03:19 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:03:26 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:03:26 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:03:26 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-A57ACECA80E0: No trained XRAY (classification) checkpoint found in models/. RadiaSense refuses to fabricate predictions without trained model weights.
+2026-12-29 16:04:34 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:04:52 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:05:01 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:05:07 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:05:08 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:05:08 | INFO     | services.image_service | Stored study STD-B61D1A54BF24 (XRAY, JPEG, 1600x724)
+2026-12-29 16:05:08 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:05:16 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:05:17 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:05:17 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-B61D1A54BF24: No trained XRAY (classification) checkpoint found in models/. RadiaSense refuses to fabricate predictions without trained model weights.
+2026-12-29 16:08:06 | INFO     | __main__ | Downloading/loading MedMNIST ChestMNIST (size=64)...
+2026-12-29 16:10:25 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:10:30 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:10:44 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:10:52 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:10:55 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:10:56 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:10:56 | INFO     | services.image_service | Stored study STD-39363D33D4C7 (XRAY, JPEG, 1600x724)
+2026-12-29 16:10:56 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:10:59 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:10:59 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:11:00 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-39363D33D4C7: No trained XRAY (classification) checkpoint found in models/. RadiaSense refuses to fabricate predictions without trained model weights.
+2026-12-29 16:13:26 | WARNING  | __main__ | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 16:14:15 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:14:16 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:14:16 | INFO     | services.image_service | Deleted study STD-39363D33D4C7
+2026-12-29 16:14:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:14:21 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:14:22 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:14:22 | INFO     | services.image_service | Stored study STD-38E178B9B887 (XRAY, JPEG, 1600x724)
+2026-12-29 16:14:22 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:14:31 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:14:32 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 16:14:32 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-38E178B9B887: No trained XRAY (classification) checkpoint found in models/. RadiaSense refuses to fabricate predictions without trained model weights.
+2026-12-29 16:18:09 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:19:12 | INFO     | __main__ | Downloading/loading MedMNIST ChestMNIST (size=64)...
+2026-12-29 16:19:19 | WARNING  | __main__ | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 16:20:30 | INFO     | __main__ | ChestMNIST Epoch 1/2 | train_loss=0.9398 | val_loss=0.9463 | val_macro_roc_auc=0.5971
+2026-12-29 16:28:50 | INFO     | __main__ | ChestMNIST Epoch 2/2 | train_loss=0.8413 | val_loss=0.9242 | val_macro_roc_auc=0.6121
+2026-12-29 16:29:02 | INFO     | ml.model_loader | Saved checkpoint bundle: xray_densenet121_chestmnist.pt and xray_densenet121_chestmnist.joblib
+2026-12-29 16:29:02 | INFO     | __main__ | Downloading public Brain Tumor MRI dataset from GitHub...
+2026-12-29 16:29:33 | INFO     | __main__ | Downloading/loading MedMNIST ChestMNIST (size=64)...
+2026-12-29 16:29:37 | WARNING  | __main__ | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 16:31:24 | INFO     | ml.model_loader | Saved checkpoint bundle: xray_densenet121_chestmnist.pt and xray_densenet121_chestmnist.joblib
+2026-12-29 16:32:44 | WARNING  | __main__ | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 16:33:50 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_resnet18_braintumor.pt and mri_resnet18_braintumor.joblib
+2026-12-29 16:34:16 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:20 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:21 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:50 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 16:34:50 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:50 | INFO     | services.patient_service | Registered patient reference PAT-API-9001
+2026-12-29 16:34:50 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 16:34:50 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:50 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:50 | INFO     | services.image_service | Stored study STD-2A331BB1D22B (XRAY, PNG, 128x128)
+2026-12-29 16:34:50 | WARNING  | services.analysis_service | X-Ray analysis failed for STD-2A331BB1D22B: No trained weights installed.
+2026-12-29 16:34:50 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 16:34:50 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 16:34:51 | WARNING  | ml.train_xray | CUDA GPU unavailable; running inference on CPU. Large studies or 3D MRI volumes may take longer.
+2026-12-29 16:34:51 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:51 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:52 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:52 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:52 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:52 | INFO     | ml.train_xray | Epoch 1/1 | train_loss=0.7558 | val_loss=1.3211 | val_macro_f1=0.0
+2026-12-29 16:34:52 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:52 | INFO     | ml.model_loader | Saved checkpoint bundle: test_densenet.pt and test_densenet.joblib
+2026-12-29 16:34:53 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:34:53 | INFO     | ml.xray_classifier | X-Ray inference completed (densenet121, 57.7 ms, top=No Finding:0.640)
+2026-12-29 16:34:53 | INFO     | ml.dicom_loader | Loaded DICOM file synthetic_chest.dcm (128x128, slices=1, modality=CR)
+2026-12-29 16:34:53 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 160x120 -> 224x224, warnings=0)
+2026-12-29 16:34:53 | INFO     | ml.image_preprocessing | Preprocessed MRI image (NIFTI, 64x64 -> 224x224, warnings=1)
+2026-12-29 16:34:54 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 16:34:58 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 150x150 -> 224x224, warnings=0)
+2026-12-29 16:34:58 | INFO     | services.image_service | Stored study STD-EF96E9BD564C (XRAY, PNG, 150x150)
+2026-12-29 16:34:58 | INFO     | services.image_service | Deleted study STD-EF96E9BD564C
+2026-12-29 16:35:03 | INFO     | database.seed_data | Database initialized: 3 users created, 3 synthetic patients created.
+2026-12-29 16:35:03 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (PNG, 128x128 -> 224x224, warnings=0)
+2026-12-29 16:35:03 | INFO     | services.image_service | Stored study STD-A9B7454D718C (XRAY, PNG, 128x128)
+2026-12-29 16:35:04 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_cls.pt and mri_cls.joblib
+2026-12-29 16:35:04 | INFO     | ml.model_loader | Saved checkpoint bundle: mri_unet.pt and mri_unet.joblib
+2026-12-29 18:13:55 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:14:05 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:14:21 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:14:26 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:14:27 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:14:27 | INFO     | services.image_service | Stored study STD-EEACA062D9B6 (XRAY, JPEG, 1600x724)
+2026-12-29 18:14:27 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:14:30 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:14:30 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:14:31 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:14:32 | INFO     | ml.xray_classifier | X-Ray inference completed (densenet121, 466.9 ms, top=Infiltration:0.729)
+2026-12-29 18:14:32 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:15:46 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:15:47 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:15:50 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:15:50 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:15:50 | INFO     | services.image_service | Stored study STD-3698FFFCFA5D (XRAY, JPEG, 1600x724)
+2026-12-29 18:15:50 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:15:54 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-29 18:15:54 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:15:55 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-29 18:15:55 | INFO     | ml.xray_classifier | X-Ray inference completed (densenet121, 96.2 ms, top=Infiltration:0.729)
+2026-12-29 18:15:55 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-30 20:24:28 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:24:39 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:24:48 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:24:55 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:24:59 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:25:07 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:25:09 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:25:15 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:25:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:53:17 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:56:48 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:57:12 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:01 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:04 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:04 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-30 20:58:04 | INFO     | services.image_service | Stored study STD-8776C3AB11A9 (XRAY, JPEG, 1600x724)
+2026-12-30 20:58:04 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-30 20:58:09 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:09 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-30 20:58:10 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-30 20:58:11 | INFO     | ml.xray_classifier | X-Ray inference completed (densenet121, 246.1 ms, top=Infiltration:0.729)
+2026-12-30 20:58:11 | INFO     | ml.image_preprocessing | Preprocessed XRAY image (JPEG, 1600x724 -> 224x224, warnings=0)
+2026-12-30 20:58:34 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:48 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:51 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:58:58 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:59:07 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:59:10 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:59:26 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:59:32 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:59:36 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
+2026-12-30 20:59:39 | INFO     | database.seed_data | Database initialized: 0 users created, 0 synthetic patients created.
